@@ -1,0 +1,152 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "available": true,
+      "description": "A mystical story about a young Andalusian shepherd who travels from his homeland in Spain to the Egyptian desert in search of treasure. Along the way, he discovers the importance of following one's dreams and listening to one's heart."
+    },
+    {
+      "id": "2",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Self Help",
+      "available": true,
+      "description": "A revolutionary guide to building good habits and breaking bad ones. James Clear reveals how tiny changes in behavior can compound into remarkable results, with practical strategies backed by cognitive science."
+    },
+    {
+      "id": "3",
+      "title": "Wings of Fire",
+      "author": "A. P. J. Abdul Kalam",
+      "category": "Biography",
+      "available": false,
+      "description": "The inspiring autobiography of Dr. A. P. J. Abdul Kalam, the Missile Man of India and former President, narrating his journey from a small-town boy to one of the greatest scientists and visionaries of modern India."
+    },
+    {
+      "id": "4",
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert T. Kiyosaki",
+      "category": "Finance",
+      "available": true,
+      "description": "What the rich teach their kids about money that the poor and middle class do not. Kiyosaki challenges conventional wisdom about personal finance and advocates for financial literacy, investing, and building assets."
+    },
+    {
+      "id": "5",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "category": "Fiction",
+      "available": true,
+      "description": "Set in the Jazz Age of 1920s America, this classic novel follows the mysterious millionaire Jay Gatsby and his obsessive love for Daisy Buchanan. A tale of decadence, idealism, and the impossibility of recapturing the past."
+    },
+    {
+      "id": "6",
+      "title": "Sapiens: A Brief History of Humankind",
+      "author": "Yuval Noah Harari",
+      "category": "History",
+      "available": true,
+      "description": "A sweeping narrative of humanity's history from the Stone Age to the twenty-first century. Harari explores how Homo sapiens came to dominate the Earth and examines the defining forces of history: cognitive revolution, agriculture, and science."
+    },
+    {
+      "id": "7",
+      "title": "The 7 Habits of Highly Effective People",
+      "author": "Stephen R. Covey",
+      "category": "Self Help",
+      "available": false,
+      "description": "One of the most inspiring and impactful books ever written, presenting an approach to life and work based on principles of fairness, integrity, honesty, and human dignity. A cornerstone of personal and professional effectiveness."
+    },
+    {
+      "id": "8",
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J. K. Rowling",
+      "category": "Fantasy",
+      "available": true,
+      "description": "The first book in the legendary Harry Potter series. Harry Potter discovers on his 11th birthday that he is a wizard, and begins his education at Hogwarts School of Witchcraft and Wizardry, unraveling the mystery of his parents' fate."
+    },
+    {
+      "id": "9",
+      "title": "1984",
+      "author": "George Orwell",
+      "category": "Dystopia",
+      "available": true,
+      "description": "A chilling dystopian masterpiece set in a totalitarian society ruled by Big Brother. Winston Smith's rebellious thoughts and forbidden love lead to a terrifying confrontation with the all-powerful Party in a world of perpetual war and surveillance."
+    },
+    {
+      "id": "10",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Technology",
+      "available": true,
+      "description": "A must-read for software engineers. Uncle Bob shares his best agile practices and experience in cleaning up code, covering naming, functions, comments, formatting, objects, error handling, unit tests, and much more."
+    },
+    {
+      "id": "11",
+      "title": "Zero to One",
+      "author": "Peter Thiel",
+      "category": "Business",
+      "available": true,
+      "description": "Notes on startups, or how to build the future. Peter Thiel, co-founder of PayPal, presents a bold new framework for thinking about innovation — building something genuinely new rather than copying what already exists."
+    },
+    {
+      "id": "12",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "category": "Productivity",
+      "available": true,
+      "description": "Rules for focused success in a distracted world. Cal Newport argues that the ability to perform deep work is becoming increasingly rare and increasingly valuable, and provides a rigorous training regimen for developing this super skill."
+    },
+    {
+      "id": "13",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "category": "Fiction",
+      "available": true,
+      "description": "Winner of the Pulitzer Prize, this beloved American classic explores racial injustice and moral growth in the American South through the eyes of young Scout Finch, as her father Atticus defends a Black man falsely accused of a crime."
+    },
+    {
+      "id": "14",
+      "title": "Think and Grow Rich",
+      "author": "Napoleon Hill",
+      "category": "Self Help",
+      "available": true,
+      "description": "One of the best-selling books of all time, based on interviews with over 500 of the most successful people of the early 20th century. Hill distills their wisdom into 13 principles for achieving wealth and success."
+    },
+    {
+      "id": "15",
+      "title": "The Lean Startup",
+      "author": "Eric Ries",
+      "category": "Business",
+      "available": true,
+      "description": "How today's entrepreneurs use continuous innovation to create radically successful businesses. The Lean Startup approach fosters companies that are both more capital efficient and that leverage human creativity more effectively."
+    }
+  ],
+  "users": [
+    {
+      "name": "student1",
+      "email": "student1@gmail.com",
+      "password": "@123",
+      "role": "student",
+      "id": "sgLY1OLtzg0"
+    },
+    {
+      "name": "admin1",
+      "email": "admin1@gmail.com",
+      "password": "@123",
+      "role": "admin",
+      "id": "J3Pb-MQlZ2I"
+    }
+  ],
+  "borrowings": [
+    {
+      "userId": "sgLY1OLtzg0",
+      "bookId": "1",
+      "bookTitle": "The Alchemist",
+      "borrowDate": "2026-11-22T04:23:58.875Z",
+      "status": "Returned",
+      "id": "O607vVo3aUQ",
+      "returnDate": "2026-11-22T04:24:14.138Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
